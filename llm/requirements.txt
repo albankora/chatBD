@@ -1,0 +1,7 @@
+flask>=3.0
+torch>=2.2
+transformers>=4.40
+psycopg2-binary>=2.9
+pymysql>=1.1
+sqlglot>=23.0
+accelerate>=0.29
